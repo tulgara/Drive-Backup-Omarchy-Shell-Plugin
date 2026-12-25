@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "id": "local.drive-backup",
+  "id": "tulgara.drive-backup",
   "name": "Drive Backup",
   "version": "1.0.0",
-  "author": "local",
+  "author": "Sergiu Tulgara",
   "license": "MIT",
   "description": "Google Drive two-way backup status, per-folder log summary, stale lock cleanup, and quick actions for omarchy-drive-backup.",
+  "homepage": "https://github.com/tulgara/omarchy-drive-backup",
+  "repository": "https://github.com/tulgara/omarchy-drive-backup",
   "keywords": [
     "backup",
     "google-drive",

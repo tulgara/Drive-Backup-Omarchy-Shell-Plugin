@@ -8,8 +8,8 @@ import qs.Ui
 
 Panel {
   id: root
-  moduleName: "local.drive-backup"
-  ipcTarget: "local.drive-backup"
+  moduleName: "tulgara.drive-backup"
+  ipcTarget: "tulgara.drive-backup"
   manageIpc: false
 
   // Optional override for `omarchy agent look plugin --set previewState=ok|running|error`
