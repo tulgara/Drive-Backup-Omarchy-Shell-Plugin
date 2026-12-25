@@ -1,11 +1,6 @@
 # Drive Backup — Omarchy Shell Plugin
 
-A minimal, native Omarchy 4.6+ bar widget and popup panel for monitoring and controlling 
-
-
-[`omarchy-drive-backup`](https://omarchy.org) (`rclone bisync` two-way Google Drive sync).
-<img width="407" height="578" alt="Preview" src="https://github.com/user-attachments/assets/422929ea-8f9a-4e07-aa45-42672b068cfa" />
-
+A minimal, native Omarchy 4.6+ bar widget and popup panel for monitoring and controlling [`omarchy-drive-backup`](https://omarchy.org) (`rclone bisync` two-way Google Drive sync).
 
 ## Features
 
@@ -66,10 +61,3 @@ Configured per widget in `~/.config/omarchy/shell.json` or via `omarchy bar set`
 - `idleIntervalSec` (default `30`, range `5–600`) — Refresh interval while idle.
 - `activeIntervalSec` (default `3`, range `1–30`) — Refresh interval while a backup is running.
 
-## Publishing Checklist
-
-Before uploading to GitHub / the Omarchy Plugin Directory:
-
-1. Update `"id"` (e.g., `"yourname.drive-backup"`), `"author"`, `"homepage"`, and `"repository"` in `manifest.json` (and update `moduleName` / `ipcTarget` in `Panel.qml` to match `"id"`).
-2. Add a `preview.png` screenshot of the open panel.
-3. Run `omarchy plugin validate .` to confirm schema compliance.

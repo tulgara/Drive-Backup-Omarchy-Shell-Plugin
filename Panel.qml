@@ -21,6 +21,8 @@ Panel {
   readonly property color accent: Commons.Color.accent
   readonly property color dim: Qt.darker(foreground, 1.5)
   readonly property string fontFamily: bar ? bar.fontFamily : Style.font.family
+  readonly property bool vertical: bar ? bar.vertical : false
+  readonly property int barSize: bar ? bar.barSize : (vertical ? Style.bar.sizeVertical : Style.bar.sizeHorizontal)
 
   readonly property string effectiveStatus: previewState !== "" ? previewState : service.backupStatus
   readonly property bool isRunning: effectiveStatus === "running"
@@ -131,8 +133,8 @@ Panel {
     service.runBackup(true)
   }
 
-  implicitWidth: button.implicitWidth
-  implicitHeight: button.implicitHeight
+  implicitWidth: root.vertical ? root.barSize : button.implicitWidth
+  implicitHeight: root.vertical ? button.implicitHeight : root.barSize
 
   onOpenedChanged: {
     forceArmed = false

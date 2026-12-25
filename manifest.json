@@ -6,8 +6,8 @@
   "author": "Sergiu Tulgara",
   "license": "MIT",
   "description": "Google Drive two-way backup status, per-folder log summary, stale lock cleanup, and quick actions for omarchy-drive-backup.",
-  "homepage": "https://github.com/tulgara/omarchy-drive-backup",
-  "repository": "https://github.com/tulgara/omarchy-drive-backup",
+  "homepage": "https://github.com/tulgara/Drive-Backup-Omarchy-Shell-Plugin",
+  "repository": "https://github.com/tulgara/Drive-Backup-Omarchy-Shell-Plugin",
   "keywords": [
     "backup",
     "google-drive",
