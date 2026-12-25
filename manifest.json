@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "local.drive-backup",
+  "name": "Drive Backup",
+  "version": "1.0.0",
+  "author": "local",
+  "license": "MIT",
+  "description": "Google Drive two-way backup status, per-folder log summary, stale lock cleanup, and quick actions for omarchy-drive-backup.",
+  "keywords": [
+    "backup",
+    "google-drive",
+    "rclone",
+    "bisync",
+    "sync",
+    "bar-widget"
+  ],
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Drive Backup",
+    "description": "Google Drive two-way backup status, per-folder log summary, stale lock cleanup, and quick actions.",
+    "category": "Files",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "idleIntervalSec": 30,
+      "activeIntervalSec": 3
+    },
+    "schema": [
+      {
+        "key": "idleIntervalSec",
+        "type": "integer",
+        "label": "Idle refresh interval (seconds)",
+        "min": 5,
+        "max": 600,
+        "step": 5,
+        "defaultValue": 30
+      },
+      {
+        "key": "activeIntervalSec",
+        "type": "integer",
+        "label": "Refresh interval while running (seconds)",
+        "min": 1,
+        "max": 30,
+        "step": 1,
+        "defaultValue": 3
+      }
+    ]
+  }
+}

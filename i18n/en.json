@@ -1,0 +1,49 @@
+{
+  "title": "Drive Backup",
+  "refresh": "Refresh status",
+  "status.running": "Syncing now",
+  "status.runningFolder": "Syncing %1",
+  "status.ok": "All %1 folders synced",
+  "status.unknown": "No backup recorded",
+  "status.failed": {
+    "one": "%1 folder failed",
+    "other": "%1 folders failed"
+  },
+  "status.staleLocks": {
+    "one": "%1 stale lock",
+    "other": "%1 stale locks"
+  },
+  "status.failedAndLocks": "%1 · %2",
+  "tooltip.ok": "Drive Backup · OK (%1)",
+  "tooltip.okNoTime": "Drive Backup · OK",
+  "tooltip.running": "Drive Backup · Syncing…",
+  "tooltip.runningFolder": "Drive Backup · Syncing %1…",
+  "tooltip.error": "Drive Backup · %1",
+  "tooltip.unknown": "Drive Backup · Never ran",
+  "info.lastRun": "Last run",
+  "info.nextRun": "Next scheduled",
+  "section.folders": "Folders",
+  "folder.ok": "OK",
+  "folder.failed": "Failed",
+  "folder.locked": "Locked",
+  "folder.syncing": "Syncing",
+  "folder.pending": "Pending",
+  "folder.unknown": "—",
+  "action.backupNow": "Backup Now",
+  "action.running": "Running…",
+  "action.forceBackup": "Force Backup",
+  "action.confirmForce": "Confirm Force?",
+  "action.cleanLocks": "Clean Locks",
+  "action.cleanLocksCount": "Clean Locks (%1)",
+  "action.openLog": "Open Log",
+  "action.editFilters": "Edit Filters",
+  "feedback.backupStarted": "Backup started",
+  "feedback.forceStarted": "Force backup started",
+  "feedback.locksCleaned": {
+    "one": "Removed %1 stale lock",
+    "other": "Removed %1 stale locks"
+  },
+  "feedback.noLocks": "No stale locks found",
+  "feedback.noLog": "No backup log found yet",
+  "feedback.statusFailed": "Could not read backup status"
+}
