@@ -1,7 +1,12 @@
 # Drive Backup — Omarchy Shell Plugin
 
-A minimal, native Omarchy 4.6+ bar widget and popup panel for monitoring and controlling [`omarchy-drive-backup`](https://omarchy.org) (`rclone bisync` two-way Google Drive sync).
+A minimal, native Omarchy 4.6+ bar widget and popup panel for monitoring and controlling 
+
+
+[`omarchy-drive-backup`](https://omarchy.org) (`rclone bisync` two-way Google Drive sync).
 <img width="407" height="578" alt="Preview" src="https://github.com/user-attachments/assets/422929ea-8f9a-4e07-aa45-42672b068cfa" />
+
+
 ## Features
 
 - **Status icon in the bar**:
